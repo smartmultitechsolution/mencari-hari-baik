@@ -1,7 +1,7 @@
 # mencari-hari-baik dan jam baik
 </br>
 <img 
-  src="assets/Aplikasi-rumah-makan.webp" 
+  src="assets/Mencari-hari-baik.webp" 
   alt="Generator Aplikasi" 
   width="50%" 
   loading="lazy" 
